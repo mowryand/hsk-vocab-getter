@@ -29,11 +29,8 @@ python hsk-vocab-getter.py fetch 1,2,3 -k 水 -o dist/water_words.csv
 
 ## Features
 
-- 🔄 Automatic pagination for large datasets
-- 🔍 Filter by keyword or initial character
-- 📊 Rich CLI with progress bars and formatted output
-- 🛡️ Retry logic for API resilience
-- 📁 Auto-flattens nested JSON to CSV
+- Rich CLI with progress bars and formatted output
+- Filter by keyword or initial character
 
 
 ## Help
