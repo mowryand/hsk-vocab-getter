@@ -12,7 +12,6 @@ ENV/
 env/
 
 # Distribution / packaging
-dist/
 build/
 *.egg-info/
 .eggs/
