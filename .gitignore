@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+.eggs/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Output files
+dist/*.csv
+
+# Track official HSK level files for distribution
+!dist/.gitkeep
+!dist/hsk_1.csv
+!dist/hsk_2.csv
+!dist/hsk_3.csv
+!dist/hsk_4.csv
+!dist/hsk_5.csv
+!dist/hsk_6.csv
+!dist/hsk_7-9.csv
+!dist/hsk_1-9.csv
+
+# Logs
+*.log
